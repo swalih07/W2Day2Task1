@@ -1,0 +1,6 @@
+@CRUDuseDI_HostAddress = http://localhost:5234
+
+GET {{CRUDuseDI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
